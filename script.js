@@ -21,8 +21,8 @@ const PREGUNTAS = [
     o: ["Toshita (el buen gusto toma tiempo)", "Yosh", "Empate técnico de 40 minutos", "Al final siempre ganamos los dos"] },
   { p: "Del 1 al 10, ¿qué tanto te mereces descansar y relajarte por todo el esfuerzo de este ciclo?",
     o: ["Un 10 rotundo", "Un 1000", "Con dormir soy feliz", "¡Me merezco el mundo!"] },
-  { p: "Última pregunta (sin nota, cero presión): ¿Cuál sería la MEJOR terapia anti-estrés del universo ahora mismo?",
-    o: ["Dormir una semana entera", "Ir al concierto de SUHO en Lima a gritar hasta quedarme sin voz", "Borrar todos los archivos Final_Final_v3_AHORASI", "Un viaje sin internet"] }
+  { p: "Última pregunta : ¿Cuál sería la MEJOR terapia anti-estrés del universo ahora mismo?",
+    o: ["Dormir una semana entera", "Ir a de paseo lejos", "Borrar todos los archivos Final_Final_v3_AHORASI", "Un viaje sin internet"] }
 ];
 
 /* Líneas de la terminal (editables) */
