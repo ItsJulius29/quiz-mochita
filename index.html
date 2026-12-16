@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Este título se ve en la vista previa de WhatsApp: no reveles la sorpresa aquí -->
+  <title>Test Anti-Estrés para Mochita ✨</title>
+  <meta property="og:title" content="Test Anti-Estrés para Mochita ✨">
+  <meta property="og:description" content="10 preguntas, cero notas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!-- 1. BIENVENIDA -->
+    <section id="inicio" class="pantalla activa">
+      <div class="tarjeta">
+        <span class="badge">✨ Edición Especial Post-Finales</span>
+        <h1>Test Anti-Estrés Oficial para Mochita</h1>
+        <p>Sobreviviste a los finales del instituto. 10 preguntas rápidas y divertidas (cero exámenes, cero notas) para desconectar el cerebro. ¿Lista?</p>
+        <button class="boton" id="btnEmpezar">Empezar mi terapia ✨</button>
+      </div>
+    </section>
+
+    <!-- 2. QUIZ (las preguntas se editan en script.js) -->
+    <section id="quiz" class="pantalla">
+      <div class="progreso">
+        <div class="progreso-texto"><span id="contador">1/10</span><span id="desestres">Desestrés 0%</span></div>
+        <div class="barra"><div id="relleno"></div></div>
+      </div>
+      <div class="tarjeta" id="tarjetaPregunta">
+        <h2 id="pregunta" tabindex="-1"></h2>
+        <div id="opciones"></div>
+        <button class="boton" id="btnAnalizar" hidden>Analizar mi nivel de estrés 🚀</button>
+      </div>
+    </section>
+
+    <!-- 3. ANÁLISIS Y GLITCH -->
+    <section id="analisis" class="pantalla">
+      <div id="cargando">
+        <div class="spinner"></div>
+        <p>Calculando nivel de estrés y puntaje final...</p>
+      </div>
+      <pre id="terminal" aria-live="polite"></pre>
+    </section>
+
+    <!-- 4. REVELACIÓN -->
+    <section id="revelacion" class="pantalla">
+      <canvas id="fuegos" aria-hidden="true"></canvas>
+      <div class="premio">
+        <div class="ticket" id="ticket">
+          <img id="imgTicket" src="assets/ticket-suho.jpeg" alt="Tu entrada para el concierto de Suho en Lima">
+          <div class="brillo"></div>
+        </div>
+        <!-- MENSAJE EDITABLE -->
+        <h2>¡TERAPIA APROBADA, MOCHITA! ❤️</h2>
+        <p>No hace falta esperar a ningún sorteo. Te mereces esto y mucho más por todo tu esfuerzo en el instituto.</p>
+        <p class="destacado">¡Te vas a ver a SUHO en Lima! Tu entrada ya es tuya.</p>
+        <button class="boton" id="btnReclamar">Reclamar mi entrada real 🎫</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: tu mensaje personal (edítalo a tu gusto) -->
+  <dialog id="modal">
+    <h2>Último paso, Mochita 🤍</h2>
+    <p>La entrada oficial no se descarga: se canjea. Abrázame fuerte (o escríbeme ahora mismo si estoy lejos) y te la paso.</p>
+    <p>Estoy muy orgulloso de ti. Terminaste el ciclo, ahora toca disfrutar.</p>
+    <p><em>Tu novio y soporte técnico personal</em></p>
+    <button class="boton" id="btnCerrar">¡Voy por mi abrazo!</button>
+  </dialog>
+
+  <audio id="musica" src="assets/suho.mp3" preload="auto" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
